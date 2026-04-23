@@ -1,0 +1,71 @@
+*{
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container{
+    width: 90vw;
+    height: 90vh;
+    overflow-y: auto;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+    border: solid black 10px;
+    background-color: white;
+    border-radius: 2rem;
+    padding: 2rem;
+}
+
+.heading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    border: solid black 5px;
+    width: 100%;
+    padding: 2rem;
+     background-color: #764ba2;
+    color: white;
+}
+
+.task{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.submit{
+    width: 30%;
+    background-color: #ff7a18;
+    color: white;
+}
+
+
+.given_task{
+    width: 100%;
+    align-self: stretch;
+}
+
+.tsk{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     background-color: #f3f4f6;
+}
+
+.delete{
+    background-color: #ff4d4d;
+}
